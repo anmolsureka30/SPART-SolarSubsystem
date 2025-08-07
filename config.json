@@ -1,0 +1,58 @@
+{
+    "AIRSHIP_SPECS": {
+        "length": 14.0,
+        "ld_ratio": 3.05,
+        "diameter": 4.6,
+        "weight": 150.0,
+        "max_payload": 10.0,
+        "drag_coefficient": 0.025,
+        "max_altitude": 200.0,
+        "min_altitude": 50.0
+    },
+    "SOLAR_SPECS": {
+        "panel_efficiency": 0.17,
+        "temp_coefficient": -0.0035,
+        "reference_temperature": 25.0,
+        "panel_weight_per_m2": 1.8,
+        "minimum_sun_angle": 5.0,
+        "threshold_angle": 30.0,
+        "panel_coverage_fraction": 0.6
+    },
+    "FLIGHT_PARAMS": {
+        "cruise_speed": 18.0,
+        "max_speed": 20.0,
+        "min_speed": 15.0,
+        "time_interval": 1800.0,
+        "start_point": [-29.6641, 17.8865],
+        "end_point": [-5.7945, -35.2110],
+        "start_time": "2025-03-05T08:00:00+02:00",
+        "max_turning_radius": 500.0,
+        "altitude_change_rate": 2.0,
+        "safety_margin": 1.2
+    },
+    "API_CONFIG": {
+        "weather_api_key": "7f59ae0ebf513f9439648ca158e22e31",  
+        "nrel_api_key": "TIyDpPk80yXr6LeaWZ1BTcIlhQTbpqMZiD8LTxVk",  
+        "max_api_calls_per_minute": 60,
+        "retry_attempts": 5,
+        "timeout": 30,
+        "ssl_verify": true,
+        "cache_duration": 3600
+    },
+    "PATHS": {
+        "base_dir": "./data",
+        "output_dir": "./output",
+        "weather_data": "./data/weather_data",
+        "irradiance_data": "./data/irradiance_data",
+        "logs": "./data/logs",
+        "waypoints_dir": "./data/waypoints",
+        "visualizations": "./output/visualizations",
+        "simulation_results": "./output/simulation_results",
+        "cache": "./data/cache", 
+        "power_output": "./output/power_output"  
+    },
+    "POWER_SYSTEM": {
+        "battery_capacity": 1000, 
+        "efficiency": 0.9
+    }
+}

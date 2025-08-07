@@ -1,0 +1,12 @@
+venv/
+venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.eggs/
+*.log       
+data/
+old data/
